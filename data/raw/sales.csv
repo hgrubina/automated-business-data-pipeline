@@ -1,0 +1,6 @@
+
+sale_id,sale_date,product_category,amount
+1,2024-01-01,Electronics,1200
+2,2024-01-02,Books,300
+3,2024-01-02,Clothing,850
+
